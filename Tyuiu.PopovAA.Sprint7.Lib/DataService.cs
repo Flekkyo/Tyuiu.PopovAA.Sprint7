@@ -168,7 +168,7 @@ namespace Tyuiu.PopovAA.Sprint7.Lib
             int rows = Employees.GetLength(0);
             int columns = Employees.GetLength(1);
 
-            for (int i = 0; i < rows - 1; i++)
+            for (int i = 0; i < rows - 1; i++) 
             {
                 for (int j = 0; j < rows - i - 1; j++)
                 {

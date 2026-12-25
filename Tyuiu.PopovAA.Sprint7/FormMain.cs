@@ -359,7 +359,7 @@ namespace Tyuiu.PopovAA.Sprint7
             int count = ds.GetCount();
             double sum = ds.GetSumSalary();
             double average = ds.GetAverageSalary();
-            double min = ds.GetMinSalary();
+            double min = ds.GetMinSalary(); 
             double max = ds.GetMaxSalary();
 
             MessageBox.Show(

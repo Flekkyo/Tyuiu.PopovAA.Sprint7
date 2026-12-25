@@ -12,7 +12,7 @@ namespace Tyuiu.PopovAA.Sprint7
 
             this.Text = "Диаграмма зарплат";
 
-            chartSalary_PAA.Series.Clear();
+            chartSalary_PAA.Series.Clear(); 
             chartSalary_PAA.Titles.Clear();
 
             chartSalary_PAA.Titles.Add("Зарплаты сотрудников");
